@@ -1,0 +1,14 @@
+{
+	"image": "ballerina/ballerina-devcontainer:2201.12.10",
+	"features": {
+		"ghcr.io/devcontainers/features/aws-cli:1": {}
+	},
+	"mounts": [
+		"type=bind,src=${localEnv:HOME}${localEnv:USERPROFILE}/.aws,dst=/home/vscode/.aws,ro"
+	],
+	"customizations": {
+		"vscode": {
+			"extensions": ["WSO2.ballerina"]
+		}
+	}
+}
